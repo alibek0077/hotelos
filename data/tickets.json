@@ -1,0 +1,22 @@
+{
+  "TKT-A8CA88": {
+    "id": "TKT-A8CA88",
+    "room_number": "203",
+    "description": "kir",
+    "priority": "critical",
+    "status": "resolved",
+    "assigned_to": "Alisher Texnik",
+    "created_at": "2026-06-01T14:16:34.897945",
+    "resolved_at": "2026-06-01T14:37:54.487233"
+  },
+  "TKT-02CA0A": {
+    "id": "TKT-02CA0A",
+    "room_number": "305",
+    "description": "Konditsioner ishlamayapti, mehmon shikoyat qildi. Tezkor ta'mirlash kerak.",
+    "priority": "high",
+    "status": "resolved",
+    "assigned_to": "Alisher Texnik",
+    "created_at": "2026-06-01T15:12:14.892263",
+    "resolved_at": "2026-06-01T15:12:29.702691"
+  }
+}

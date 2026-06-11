@@ -1,0 +1,46 @@
+{
+  "G-C19017F5": {
+    "id": "G-C19017F5",
+    "name": "Sardorbek",
+    "email": "spanjiyev2007@gmail.com",
+    "phone": "Sardorbek",
+    "password": "Sardorbek",
+    "created_at": "2026-06-01T16:28:30.851265",
+    "current_booking": {
+      "guest_id": "21EE4B72",
+      "room_number": "411",
+      "room_type": "double",
+      "floor": 4,
+      "nights": 12,
+      "check_in_time": "2026-06-01T16:29:45.778896"
+    },
+    "booking_history": []
+  },
+  "G-701B0513": {
+    "id": "G-701B0513",
+    "name": "Najotbek",
+    "email": "najotbek@gmail.com",
+    "phone": "Najotbek",
+    "password": "Najotbek",
+    "created_at": "2026-06-01T16:52:18.232194",
+    "current_booking": {
+      "guest_id": "11968DBB",
+      "room_number": "315",
+      "room_type": "suite",
+      "floor": 3,
+      "nights": 15,
+      "check_in_time": "2026-06-01T16:52:31.696923"
+    },
+    "booking_history": []
+  },
+  "G-A3F4CC81": {
+    "id": "G-A3F4CC81",
+    "name": "ppp",
+    "email": "muhammadumarasatillayev@gmail.com",
+    "phone": "ppp",
+    "password": "muhammadumarasatillayev@gmail.com",
+    "created_at": "2026-06-01T17:20:32.886073",
+    "current_booking": null,
+    "booking_history": []
+  }
+}

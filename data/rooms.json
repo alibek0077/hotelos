@@ -1,0 +1,1202 @@
+{
+  "101": {
+    "room_number": "101",
+    "floor": 1,
+    "room_type": "single",
+    "status": "clean",
+    "guest_id": null,
+    "cleaned_at": "2026-06-01T15:36:34.454268",
+    "near_elevator": true,
+    "near_stairs": false
+  },
+  "102": {
+    "room_number": "102",
+    "floor": 1,
+    "room_type": "single",
+    "status": "clean",
+    "guest_id": null,
+    "cleaned_at": "2026-06-01T16:08:30.807760",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "103": {
+    "room_number": "103",
+    "floor": 1,
+    "room_type": "single",
+    "status": "clean",
+    "guest_id": null,
+    "cleaned_at": "2026-06-01T16:08:31.763019",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "104": {
+    "room_number": "104",
+    "floor": 1,
+    "room_type": "single",
+    "status": "clean",
+    "guest_id": null,
+    "cleaned_at": "2026-06-01T16:08:32.821704",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "105": {
+    "room_number": "105",
+    "floor": 1,
+    "room_type": "single",
+    "status": "clean",
+    "guest_id": null,
+    "cleaned_at": "2026-06-01T16:49:51.111086",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "106": {
+    "room_number": "106",
+    "floor": 1,
+    "room_type": "single",
+    "status": "clean",
+    "guest_id": null,
+    "cleaned_at": "2026-06-01T16:49:51.644629",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "107": {
+    "room_number": "107",
+    "floor": 1,
+    "room_type": "single",
+    "status": "clean",
+    "guest_id": null,
+    "cleaned_at": "2026-06-01T16:49:52.222284",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "108": {
+    "room_number": "108",
+    "floor": 1,
+    "room_type": "single",
+    "status": "clean",
+    "guest_id": null,
+    "cleaned_at": "2026-06-01T16:49:52.731557",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "109": {
+    "room_number": "109",
+    "floor": 1,
+    "room_type": "double",
+    "status": "occupied",
+    "guest_id": "010F6E64",
+    "cleaned_at": "2025-01-01T16:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "110": {
+    "room_number": "110",
+    "floor": 1,
+    "room_type": "double",
+    "status": "occupied",
+    "guest_id": "F789E0C1",
+    "cleaned_at": "2025-01-01T17:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "111": {
+    "room_number": "111",
+    "floor": 1,
+    "room_type": "double",
+    "status": "occupied",
+    "guest_id": "DC483058",
+    "cleaned_at": "2025-01-01T18:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "112": {
+    "room_number": "112",
+    "floor": 1,
+    "room_type": "double",
+    "status": "occupied",
+    "guest_id": "D4CE2FD5",
+    "cleaned_at": "2025-01-01T19:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "113": {
+    "room_number": "113",
+    "floor": 1,
+    "room_type": "double",
+    "status": "occupied",
+    "guest_id": "802083EF",
+    "cleaned_at": "2025-01-01T20:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "114": {
+    "room_number": "114",
+    "floor": 1,
+    "room_type": "double",
+    "status": "occupied",
+    "guest_id": "40DAB793",
+    "cleaned_at": "2025-01-01T21:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "115": {
+    "room_number": "115",
+    "floor": 1,
+    "room_type": "suite",
+    "status": "occupied",
+    "guest_id": "3F8C1016",
+    "cleaned_at": "2025-01-01T22:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "116": {
+    "room_number": "116",
+    "floor": 1,
+    "room_type": "suite",
+    "status": "occupied",
+    "guest_id": "CC3E6C66",
+    "cleaned_at": "2025-01-01T23:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "117": {
+    "room_number": "117",
+    "floor": 1,
+    "room_type": "suite",
+    "status": "occupied",
+    "guest_id": "3C4E2C9C",
+    "cleaned_at": "2025-01-02T00:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "118": {
+    "room_number": "118",
+    "floor": 1,
+    "room_type": "suite",
+    "status": "occupied",
+    "guest_id": "8346E1E6",
+    "cleaned_at": "2025-01-02T01:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "119": {
+    "room_number": "119",
+    "floor": 1,
+    "room_type": "accessible",
+    "status": "occupied",
+    "guest_id": "2B363CC1",
+    "cleaned_at": "2025-01-02T02:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "120": {
+    "room_number": "120",
+    "floor": 1,
+    "room_type": "accessible",
+    "status": "occupied",
+    "guest_id": "58ACFA3B",
+    "cleaned_at": "2025-01-02T03:00:00",
+    "near_elevator": false,
+    "near_stairs": true
+  },
+  "201": {
+    "room_number": "201",
+    "floor": 2,
+    "room_type": "single",
+    "status": "occupied",
+    "guest_id": "25050670",
+    "cleaned_at": "2026-06-01T15:36:36.324877",
+    "near_elevator": true,
+    "near_stairs": false
+  },
+  "202": {
+    "room_number": "202",
+    "floor": 2,
+    "room_type": "single",
+    "status": "occupied",
+    "guest_id": "5AE022C1",
+    "cleaned_at": "2025-01-02T05:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "203": {
+    "room_number": "203",
+    "floor": 2,
+    "room_type": "single",
+    "status": "occupied",
+    "guest_id": "DE6CEB81",
+    "cleaned_at": "2025-01-02T06:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "204": {
+    "room_number": "204",
+    "floor": 2,
+    "room_type": "single",
+    "status": "occupied",
+    "guest_id": "9D4DFE07",
+    "cleaned_at": "2025-01-02T07:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "205": {
+    "room_number": "205",
+    "floor": 2,
+    "room_type": "single",
+    "status": "occupied",
+    "guest_id": "369BBB98",
+    "cleaned_at": "2025-01-02T08:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "206": {
+    "room_number": "206",
+    "floor": 2,
+    "room_type": "single",
+    "status": "occupied",
+    "guest_id": "4EBE7D28",
+    "cleaned_at": "2025-01-02T09:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "207": {
+    "room_number": "207",
+    "floor": 2,
+    "room_type": "single",
+    "status": "occupied",
+    "guest_id": "1F095DA8",
+    "cleaned_at": "2025-01-02T10:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "208": {
+    "room_number": "208",
+    "floor": 2,
+    "room_type": "single",
+    "status": "occupied",
+    "guest_id": "74FA7CEB",
+    "cleaned_at": "2025-01-02T11:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "209": {
+    "room_number": "209",
+    "floor": 2,
+    "room_type": "double",
+    "status": "occupied",
+    "guest_id": "F837F52E",
+    "cleaned_at": "2025-01-02T12:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "210": {
+    "room_number": "210",
+    "floor": 2,
+    "room_type": "double",
+    "status": "occupied",
+    "guest_id": "6D8E5AA4",
+    "cleaned_at": "2025-01-02T13:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "211": {
+    "room_number": "211",
+    "floor": 2,
+    "room_type": "double",
+    "status": "occupied",
+    "guest_id": "C9CCFAB6",
+    "cleaned_at": "2025-01-02T14:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "212": {
+    "room_number": "212",
+    "floor": 2,
+    "room_type": "double",
+    "status": "occupied",
+    "guest_id": "0682822D",
+    "cleaned_at": "2025-01-02T15:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "213": {
+    "room_number": "213",
+    "floor": 2,
+    "room_type": "double",
+    "status": "occupied",
+    "guest_id": "C018F6C7",
+    "cleaned_at": "2025-01-02T16:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "214": {
+    "room_number": "214",
+    "floor": 2,
+    "room_type": "double",
+    "status": "occupied",
+    "guest_id": "492FD059",
+    "cleaned_at": "2025-01-02T17:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "215": {
+    "room_number": "215",
+    "floor": 2,
+    "room_type": "suite",
+    "status": "occupied",
+    "guest_id": "794BF141",
+    "cleaned_at": "2025-01-02T18:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "216": {
+    "room_number": "216",
+    "floor": 2,
+    "room_type": "suite",
+    "status": "occupied",
+    "guest_id": "5F813D1B",
+    "cleaned_at": "2025-01-02T19:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "217": {
+    "room_number": "217",
+    "floor": 2,
+    "room_type": "suite",
+    "status": "occupied",
+    "guest_id": "48C2120C",
+    "cleaned_at": "2025-01-02T20:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "218": {
+    "room_number": "218",
+    "floor": 2,
+    "room_type": "suite",
+    "status": "occupied",
+    "guest_id": "41C5C3FE",
+    "cleaned_at": "2025-01-02T21:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "219": {
+    "room_number": "219",
+    "floor": 2,
+    "room_type": "accessible",
+    "status": "occupied",
+    "guest_id": "3ECC4082",
+    "cleaned_at": "2025-01-02T22:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "220": {
+    "room_number": "220",
+    "floor": 2,
+    "room_type": "accessible",
+    "status": "occupied",
+    "guest_id": "0DF00E07",
+    "cleaned_at": "2025-01-02T23:00:00",
+    "near_elevator": false,
+    "near_stairs": true
+  },
+  "301": {
+    "room_number": "301",
+    "floor": 3,
+    "room_type": "single",
+    "status": "occupied",
+    "guest_id": "C34CF214",
+    "cleaned_at": "2025-01-03T00:00:00",
+    "near_elevator": true,
+    "near_stairs": false
+  },
+  "302": {
+    "room_number": "302",
+    "floor": 3,
+    "room_type": "single",
+    "status": "occupied",
+    "guest_id": "22F58C98",
+    "cleaned_at": "2025-01-03T01:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "303": {
+    "room_number": "303",
+    "floor": 3,
+    "room_type": "single",
+    "status": "occupied",
+    "guest_id": "6CDC7EFC",
+    "cleaned_at": "2025-01-03T02:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "304": {
+    "room_number": "304",
+    "floor": 3,
+    "room_type": "single",
+    "status": "occupied",
+    "guest_id": "FC06D66F",
+    "cleaned_at": "2025-01-03T03:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "305": {
+    "room_number": "305",
+    "floor": 3,
+    "room_type": "single",
+    "status": "occupied",
+    "guest_id": "BF37D563",
+    "cleaned_at": "2025-01-03T04:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "306": {
+    "room_number": "306",
+    "floor": 3,
+    "room_type": "single",
+    "status": "occupied",
+    "guest_id": "54CABB4B",
+    "cleaned_at": "2025-01-03T05:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "307": {
+    "room_number": "307",
+    "floor": 3,
+    "room_type": "single",
+    "status": "occupied",
+    "guest_id": "A160C4D3",
+    "cleaned_at": "2025-01-03T06:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "308": {
+    "room_number": "308",
+    "floor": 3,
+    "room_type": "single",
+    "status": "occupied",
+    "guest_id": "8EF3A5B7",
+    "cleaned_at": "2025-01-03T07:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "309": {
+    "room_number": "309",
+    "floor": 3,
+    "room_type": "double",
+    "status": "occupied",
+    "guest_id": "DB9A3A00",
+    "cleaned_at": "2025-01-03T08:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "310": {
+    "room_number": "310",
+    "floor": 3,
+    "room_type": "double",
+    "status": "occupied",
+    "guest_id": "B81A0CCA",
+    "cleaned_at": "2025-01-03T09:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "311": {
+    "room_number": "311",
+    "floor": 3,
+    "room_type": "double",
+    "status": "occupied",
+    "guest_id": "43C4AA16",
+    "cleaned_at": "2025-01-03T10:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "312": {
+    "room_number": "312",
+    "floor": 3,
+    "room_type": "double",
+    "status": "occupied",
+    "guest_id": "60441AE5",
+    "cleaned_at": "2025-01-03T11:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "313": {
+    "room_number": "313",
+    "floor": 3,
+    "room_type": "double",
+    "status": "occupied",
+    "guest_id": "B5CEABCA",
+    "cleaned_at": "2025-01-03T12:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "314": {
+    "room_number": "314",
+    "floor": 3,
+    "room_type": "double",
+    "status": "occupied",
+    "guest_id": "8BAED2EA",
+    "cleaned_at": "2026-06-01T16:08:35.620861",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "315": {
+    "room_number": "315",
+    "floor": 3,
+    "room_type": "suite",
+    "status": "occupied",
+    "guest_id": "11968DBB",
+    "cleaned_at": "2026-06-01T16:08:36.771919",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "316": {
+    "room_number": "316",
+    "floor": 3,
+    "room_type": "suite",
+    "status": "occupied",
+    "guest_id": "8C5AFCEC",
+    "cleaned_at": "2025-01-03T15:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "317": {
+    "room_number": "317",
+    "floor": 3,
+    "room_type": "suite",
+    "status": "occupied",
+    "guest_id": "9E6FA688",
+    "cleaned_at": "2025-01-03T16:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "318": {
+    "room_number": "318",
+    "floor": 3,
+    "room_type": "suite",
+    "status": "occupied",
+    "guest_id": "F7191E25",
+    "cleaned_at": "2025-01-03T17:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "319": {
+    "room_number": "319",
+    "floor": 3,
+    "room_type": "accessible",
+    "status": "occupied",
+    "guest_id": "B1831741",
+    "cleaned_at": "2025-01-03T18:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "320": {
+    "room_number": "320",
+    "floor": 3,
+    "room_type": "accessible",
+    "status": "occupied",
+    "guest_id": "313628C9",
+    "cleaned_at": "2025-01-03T19:00:00",
+    "near_elevator": false,
+    "near_stairs": true
+  },
+  "401": {
+    "room_number": "401",
+    "floor": 4,
+    "room_type": "single",
+    "status": "occupied",
+    "guest_id": "4ED66DC6",
+    "cleaned_at": "2025-01-03T20:00:00",
+    "near_elevator": true,
+    "near_stairs": false
+  },
+  "402": {
+    "room_number": "402",
+    "floor": 4,
+    "room_type": "single",
+    "status": "occupied",
+    "guest_id": "2834488F",
+    "cleaned_at": "2025-01-03T21:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "403": {
+    "room_number": "403",
+    "floor": 4,
+    "room_type": "single",
+    "status": "occupied",
+    "guest_id": "12857755",
+    "cleaned_at": "2025-01-03T22:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "404": {
+    "room_number": "404",
+    "floor": 4,
+    "room_type": "single",
+    "status": "occupied",
+    "guest_id": "1CA86052",
+    "cleaned_at": "2025-01-03T23:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "405": {
+    "room_number": "405",
+    "floor": 4,
+    "room_type": "single",
+    "status": "occupied",
+    "guest_id": "D371202C",
+    "cleaned_at": "2025-01-04T00:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "406": {
+    "room_number": "406",
+    "floor": 4,
+    "room_type": "single",
+    "status": "occupied",
+    "guest_id": "2FC1B947",
+    "cleaned_at": "2025-01-04T01:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "407": {
+    "room_number": "407",
+    "floor": 4,
+    "room_type": "single",
+    "status": "occupied",
+    "guest_id": "769BBEB9",
+    "cleaned_at": "2025-01-04T02:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "408": {
+    "room_number": "408",
+    "floor": 4,
+    "room_type": "single",
+    "status": "clean",
+    "guest_id": null,
+    "cleaned_at": "2026-06-01T16:08:39.562902",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "409": {
+    "room_number": "409",
+    "floor": 4,
+    "room_type": "double",
+    "status": "occupied",
+    "guest_id": "A1133D7B",
+    "cleaned_at": "2025-01-04T04:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "410": {
+    "room_number": "410",
+    "floor": 4,
+    "room_type": "double",
+    "status": "occupied",
+    "guest_id": "D6FABED3",
+    "cleaned_at": "2025-01-04T05:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "411": {
+    "room_number": "411",
+    "floor": 4,
+    "room_type": "double",
+    "status": "occupied",
+    "guest_id": "21EE4B72",
+    "cleaned_at": "2026-06-01T15:36:40.802600",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "412": {
+    "room_number": "412",
+    "floor": 4,
+    "room_type": "double",
+    "status": "occupied",
+    "guest_id": "3E3FEB0D",
+    "cleaned_at": "2025-01-04T07:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "413": {
+    "room_number": "413",
+    "floor": 4,
+    "room_type": "double",
+    "status": "occupied",
+    "guest_id": "9F082006",
+    "cleaned_at": "2025-01-04T08:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "414": {
+    "room_number": "414",
+    "floor": 4,
+    "room_type": "double",
+    "status": "occupied",
+    "guest_id": "E287F724",
+    "cleaned_at": "2025-01-04T09:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "415": {
+    "room_number": "415",
+    "floor": 4,
+    "room_type": "suite",
+    "status": "occupied",
+    "guest_id": "5C808673",
+    "cleaned_at": "2025-01-04T10:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "416": {
+    "room_number": "416",
+    "floor": 4,
+    "room_type": "suite",
+    "status": "occupied",
+    "guest_id": "3AEF341F",
+    "cleaned_at": "2025-01-04T11:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "417": {
+    "room_number": "417",
+    "floor": 4,
+    "room_type": "suite",
+    "status": "occupied",
+    "guest_id": "01D9D64D",
+    "cleaned_at": "2025-01-04T12:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "418": {
+    "room_number": "418",
+    "floor": 4,
+    "room_type": "suite",
+    "status": "occupied",
+    "guest_id": "5C0604E8",
+    "cleaned_at": "2025-01-04T13:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "419": {
+    "room_number": "419",
+    "floor": 4,
+    "room_type": "accessible",
+    "status": "occupied",
+    "guest_id": "54CD00B1",
+    "cleaned_at": "2025-01-04T14:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "420": {
+    "room_number": "420",
+    "floor": 4,
+    "room_type": "accessible",
+    "status": "occupied",
+    "guest_id": "93146028",
+    "cleaned_at": "2025-01-04T15:00:00",
+    "near_elevator": false,
+    "near_stairs": true
+  },
+  "501": {
+    "room_number": "501",
+    "floor": 5,
+    "room_type": "single",
+    "status": "occupied",
+    "guest_id": "578F96C3",
+    "cleaned_at": "2025-01-04T16:00:00",
+    "near_elevator": true,
+    "near_stairs": false
+  },
+  "502": {
+    "room_number": "502",
+    "floor": 5,
+    "room_type": "single",
+    "status": "occupied",
+    "guest_id": "47E5C7DB",
+    "cleaned_at": "2025-01-04T17:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "503": {
+    "room_number": "503",
+    "floor": 5,
+    "room_type": "single",
+    "status": "occupied",
+    "guest_id": "706A73EB",
+    "cleaned_at": "2025-01-04T18:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "504": {
+    "room_number": "504",
+    "floor": 5,
+    "room_type": "single",
+    "status": "occupied",
+    "guest_id": "E5942F98",
+    "cleaned_at": "2025-01-04T19:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "505": {
+    "room_number": "505",
+    "floor": 5,
+    "room_type": "single",
+    "status": "occupied",
+    "guest_id": "1CFFE792",
+    "cleaned_at": "2025-01-04T20:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "506": {
+    "room_number": "506",
+    "floor": 5,
+    "room_type": "single",
+    "status": "occupied",
+    "guest_id": "476EBBAD",
+    "cleaned_at": "2025-01-04T21:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "507": {
+    "room_number": "507",
+    "floor": 5,
+    "room_type": "single",
+    "status": "occupied",
+    "guest_id": "1542D25D",
+    "cleaned_at": "2025-01-04T22:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "508": {
+    "room_number": "508",
+    "floor": 5,
+    "room_type": "single",
+    "status": "clean",
+    "guest_id": null,
+    "cleaned_at": "2026-06-01T16:08:50.129778",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "509": {
+    "room_number": "509",
+    "floor": 5,
+    "room_type": "double",
+    "status": "occupied",
+    "guest_id": "E7525041",
+    "cleaned_at": "2025-01-05T00:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "510": {
+    "room_number": "510",
+    "floor": 5,
+    "room_type": "double",
+    "status": "occupied",
+    "guest_id": "E04C8382",
+    "cleaned_at": "2025-01-05T01:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "511": {
+    "room_number": "511",
+    "floor": 5,
+    "room_type": "double",
+    "status": "occupied",
+    "guest_id": "37DC111E",
+    "cleaned_at": "2025-01-05T02:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "512": {
+    "room_number": "512",
+    "floor": 5,
+    "room_type": "double",
+    "status": "occupied",
+    "guest_id": "C7B567C9",
+    "cleaned_at": "2025-01-05T03:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "513": {
+    "room_number": "513",
+    "floor": 5,
+    "room_type": "double",
+    "status": "occupied",
+    "guest_id": "60776C82",
+    "cleaned_at": "2025-01-05T04:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "514": {
+    "room_number": "514",
+    "floor": 5,
+    "room_type": "double",
+    "status": "occupied",
+    "guest_id": "9F279FC3",
+    "cleaned_at": "2025-01-05T05:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "515": {
+    "room_number": "515",
+    "floor": 5,
+    "room_type": "suite",
+    "status": "occupied",
+    "guest_id": "4610B57F",
+    "cleaned_at": "2025-01-05T06:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "516": {
+    "room_number": "516",
+    "floor": 5,
+    "room_type": "suite",
+    "status": "occupied",
+    "guest_id": "8C27E1D3",
+    "cleaned_at": "2025-01-05T07:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "517": {
+    "room_number": "517",
+    "floor": 5,
+    "room_type": "suite",
+    "status": "occupied",
+    "guest_id": "A88229AA",
+    "cleaned_at": "2025-01-05T08:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "518": {
+    "room_number": "518",
+    "floor": 5,
+    "room_type": "suite",
+    "status": "occupied",
+    "guest_id": "2E49114B",
+    "cleaned_at": "2025-01-05T09:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "519": {
+    "room_number": "519",
+    "floor": 5,
+    "room_type": "accessible",
+    "status": "occupied",
+    "guest_id": "C842DA3F",
+    "cleaned_at": "2025-01-05T10:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "520": {
+    "room_number": "520",
+    "floor": 5,
+    "room_type": "accessible",
+    "status": "occupied",
+    "guest_id": "E2476E85",
+    "cleaned_at": "2025-01-05T11:00:00",
+    "near_elevator": false,
+    "near_stairs": true
+  },
+  "601": {
+    "room_number": "601",
+    "floor": 6,
+    "room_type": "single",
+    "status": "occupied",
+    "guest_id": "8271A410",
+    "cleaned_at": "2025-01-05T12:00:00",
+    "near_elevator": true,
+    "near_stairs": false
+  },
+  "602": {
+    "room_number": "602",
+    "floor": 6,
+    "room_type": "single",
+    "status": "clean",
+    "guest_id": null,
+    "cleaned_at": "2026-06-01T16:08:53.087700",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "603": {
+    "room_number": "603",
+    "floor": 6,
+    "room_type": "single",
+    "status": "occupied",
+    "guest_id": "29B7F359",
+    "cleaned_at": "2025-01-05T14:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "604": {
+    "room_number": "604",
+    "floor": 6,
+    "room_type": "single",
+    "status": "occupied",
+    "guest_id": "9F952C32",
+    "cleaned_at": "2025-01-05T15:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "605": {
+    "room_number": "605",
+    "floor": 6,
+    "room_type": "single",
+    "status": "occupied",
+    "guest_id": "44107FE6",
+    "cleaned_at": "2025-01-05T16:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "606": {
+    "room_number": "606",
+    "floor": 6,
+    "room_type": "single",
+    "status": "occupied",
+    "guest_id": "2D2F906E",
+    "cleaned_at": "2025-01-05T17:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "607": {
+    "room_number": "607",
+    "floor": 6,
+    "room_type": "single",
+    "status": "occupied",
+    "guest_id": "6509640E",
+    "cleaned_at": "2025-01-05T18:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "608": {
+    "room_number": "608",
+    "floor": 6,
+    "room_type": "single",
+    "status": "occupied",
+    "guest_id": "BE556755",
+    "cleaned_at": "2025-01-05T19:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "609": {
+    "room_number": "609",
+    "floor": 6,
+    "room_type": "double",
+    "status": "occupied",
+    "guest_id": "2878DA40",
+    "cleaned_at": "2025-01-05T20:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "610": {
+    "room_number": "610",
+    "floor": 6,
+    "room_type": "double",
+    "status": "occupied",
+    "guest_id": "684AC628",
+    "cleaned_at": "2025-01-05T21:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "611": {
+    "room_number": "611",
+    "floor": 6,
+    "room_type": "double",
+    "status": "occupied",
+    "guest_id": "C437B3BF",
+    "cleaned_at": "2025-01-05T22:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "612": {
+    "room_number": "612",
+    "floor": 6,
+    "room_type": "double",
+    "status": "occupied",
+    "guest_id": "C3029F2E",
+    "cleaned_at": "2025-01-05T23:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "613": {
+    "room_number": "613",
+    "floor": 6,
+    "room_type": "double",
+    "status": "occupied",
+    "guest_id": "4B06A9CA",
+    "cleaned_at": "2025-01-06T00:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "614": {
+    "room_number": "614",
+    "floor": 6,
+    "room_type": "double",
+    "status": "occupied",
+    "guest_id": "5058327C",
+    "cleaned_at": "2025-01-06T01:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "615": {
+    "room_number": "615",
+    "floor": 6,
+    "room_type": "suite",
+    "status": "occupied",
+    "guest_id": "285AED56",
+    "cleaned_at": "2025-01-06T02:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "616": {
+    "room_number": "616",
+    "floor": 6,
+    "room_type": "suite",
+    "status": "clean",
+    "guest_id": null,
+    "cleaned_at": "2026-06-01T16:08:55.056332",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "617": {
+    "room_number": "617",
+    "floor": 6,
+    "room_type": "suite",
+    "status": "occupied",
+    "guest_id": "9A6B501A",
+    "cleaned_at": "2025-01-06T04:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "618": {
+    "room_number": "618",
+    "floor": 6,
+    "room_type": "suite",
+    "status": "occupied",
+    "guest_id": "712BBAAF",
+    "cleaned_at": "2025-01-06T05:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "619": {
+    "room_number": "619",
+    "floor": 6,
+    "room_type": "accessible",
+    "status": "occupied",
+    "guest_id": "33781DE4",
+    "cleaned_at": "2025-01-06T06:00:00",
+    "near_elevator": false,
+    "near_stairs": false
+  },
+  "620": {
+    "room_number": "620",
+    "floor": 6,
+    "room_type": "accessible",
+    "status": "occupied",
+    "guest_id": "B5C99E74",
+    "cleaned_at": "2025-01-06T07:00:00",
+    "near_elevator": false,
+    "near_stairs": true
+  }
+}

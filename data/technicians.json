@@ -1,0 +1,22 @@
+{
+  "T001": {
+    "id": "T001",
+    "name": "Alisher Texnik",
+    "busy": false
+  },
+  "T002": {
+    "id": "T002",
+    "name": "Bobur Texnik",
+    "busy": false
+  },
+  "T003": {
+    "id": "T003",
+    "name": "Sardor Texnik",
+    "busy": false
+  },
+  "T004": {
+    "id": "T004",
+    "name": "Jasur Texnik",
+    "busy": false
+  }
+}
